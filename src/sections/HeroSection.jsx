@@ -305,21 +305,9 @@ export default function HeroSection({
 
         <ol className="landing-hero__event-list">
           <li>
-            Children&rsquo;s Day Storytelling
+            The Friday Evening Detectives Club
             <span className="landing-hero__event-date">
-              14 Nov
-            </span>
-          </li>
-          <li>
-            Read Under the Stars
-            <span className="landing-hero__event-date">
-              20&ndash;22 Nov
-            </span>
-          </li>
-          <li>
-            Sound &amp; Spell Safari
-            <span className="landing-hero__event-date">
-              5 Dec
+              11 Dec
             </span>
           </li>
         </ol>

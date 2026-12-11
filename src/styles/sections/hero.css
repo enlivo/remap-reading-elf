@@ -124,12 +124,7 @@
   position: absolute;
   z-index: 4;
 
-  /*
-   * Pushed down from 17.3% so the three-line New Events pill
-   * (.landing-hero__event below) clears it - see that block's own
-   * comment for the height math.
-   */
-  top: 22%;
+  top: 17.3%;
   left: 27%;
 
   width: 44%;
