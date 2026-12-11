@@ -607,6 +607,14 @@
   line-height: 1.45;
 }
 
+.book-series__note {
+  margin: clamp(24px, 3vw, 40px) 0 0;
+  color: var(--bk-brown);
+  font-size: clamp(15px, 1.1vw, 18px);
+  font-style: italic;
+  text-align: center;
+}
+
 /* ---------- call to action (same green band as the blog "read more") ---------- */
 
 .book-cta {

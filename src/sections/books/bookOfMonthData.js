@@ -53,9 +53,134 @@ import imggruffalo from "../../../assets/images/books-page/book-of-month/julia-d
 import imggruffalos_child from "../../../assets/images/books-page/book-of-month/julia-donaldson-gruffalos-child.webp";
 import imgroom_on_the_broom from "../../../assets/images/books-page/book-of-month/julia-donaldson-room-on-the-broom.webp";
 
+import imgindian_in_the_cupboard from "../../../assets/images/books-page/book-of-month/lynne-reid-banks-indian-in-the-cupboard.webp";
+import imgbanks_author from "../../../assets/images/books-page/book-of-month/lynne-reid-banks-author.webp";
+import imgreturn_of_the_indian from "../../../assets/images/books-page/book-of-month/lynne-reid-banks-return-of-the-indian.webp";
+import imgsecret_of_the_indian from "../../../assets/images/books-page/book-of-month/lynne-reid-banks-secret-of-the-indian.webp";
+import imgmystery_of_the_cupboard from "../../../assets/images/books-page/book-of-month/lynne-reid-banks-mystery-of-the-cupboard.webp";
+
 import ctaShelf from "../../../assets/images/books-page/book-of-month/images-book-bg.webp";
 
 export const BOOKS_OF_MONTH = [
+  {
+    slug: "the-indian-in-the-cupboard",
+    metaDescription: "Explore this month’s featured book: The Indian in the Cupboard by Lynne Reid Banks. A tiny plastic figure comes to life inside a magic cupboard, for readers aged 8-12.",
+    card: {
+      title: "The Indian in the Cupboard",
+      author: "Lynne Reid Banks",
+      month: "December",
+      desc: "Some cupboards hold things. This one holds an entire world.",
+      image: imgindian_in_the_cupboard,
+    },
+    hero: {
+      badge: "📚 BOOK OF THE MONTH - December",
+      title: ["The Indian", "in the Cupboard"],
+      author: "By Lynne Reid Banks",
+      cover: imgindian_in_the_cupboard,
+      meta: ["Fantasy / Adventure / Classic Children’s Fiction", "8–12 years · Perfect for curious readers who love magic, mystery and extraordinary adventures."],
+      paras: [
+        "What if the little plastic figure on your shelf wasn’t really a toy? What if, one night, you placed it inside a cupboard, turned a key, and discovered that it was alive? That’s exactly what happens to Omri.",
+        "For his birthday, Omri receives a small plastic figure from his best friend and an old metal cupboard from his brother. When he discovers a key that fits the cupboard, he unlocks something he could never have imagined. The little figure comes to life as a tiny man named Little Bear, transported from another time and place.",
+        "Suddenly, Omri’s ordinary bedroom becomes the setting for an extraordinary adventure. But looking after someone who is very real, even if they are only a few inches tall, turns out to be far more complicated than playing with a toy.",
+        "What begins as a magical discovery soon becomes a story about friendship, trust, choices and responsibility. Some cupboards hold things. This one holds an entire world.",
+      ],
+    },
+    sections: [
+      {
+        kind: "grid",
+        variant: "cards",
+        title: "Creative Learning Activities",
+        subtitle: "Take the adventure beyond the pages with these imaginative activities.",
+        items: [
+          { title: "Build Your Own Miniature World", text: "Imagine discovering a tiny person living inside an ordinary object. What would their world look like? Create a miniature room, home or landscape using a shoebox, cardboard, paper and everyday materials. Think about furniture, food, shelter and all the little details a tiny visitor might need.", icon: "🏠" },
+          { title: "A Day in Omri’s Shoes", text: "Imagine you have discovered a magical cupboard just like Omri’s. What would you do first? Who would you tell? What would you be most excited or worried about? Write a diary entry describing your first day with the magical cupboard.", icon: "📔" },
+          { title: "The Rules of the Magic Cupboard", text: "Omri soon discovers that magic comes with responsibilities. Imagine you were given the cupboard. Create five rules that everyone must follow when bringing a miniature person to life. Think about safety, kindness, privacy, respect and making sure the person gets to make their own choices.", icon: "🗝️" },
+        ],
+      },
+      {
+        kind: "feature",
+        title: "Bring the Story Home",
+        // TODO: add the companion/collectibles product photo here (image: <import>); until then the section renders text-only.
+        paras: [
+          "Continue the adventure beyond the book with a little imagination of your own. Create a miniature world, design a tiny home or build a special cupboard-inspired keepsake to remind you of Omri’s extraordinary discovery.",
+          "Because sometimes, the smallest worlds leave us with the biggest ideas.",
+        ],
+        note: "✨ Available exclusively at The Reading Elf.",
+        bg: "#FFF6EA",
+      },
+      {
+        kind: "grid",
+        variant: "themes",
+        title: "Discussion Points & Themes",
+        items: [
+          { title: "When Does a Toy Become a Person?", text: "At first, Omri sees Little Bear as a toy that has magically come alive. But as he gets to know him, he begins to understand that Little Bear has his own thoughts, feelings, history and choices. What changes when Omri starts seeing him as a person rather than something he owns?", icon: "🧸" },
+          { title: "Magic Comes With Responsibility", text: "Having a magical cupboard sounds exciting. But Omri soon realises that his actions have consequences. If you had the power to bring something to life, what responsibilities would come with it?", icon: "🗝️" },
+          { title: "Friendship Across Different Worlds", text: "Omri and Little Bear come from completely different times and ways of life. Yet they begin to understand and trust each other. Can two people with very different experiences become good friends? What helps them understand one another?", icon: "🤝" },
+          { title: "Power, Choice and Respect", text: "Omri has the power to open and close the cupboard, but Little Bear has his own wishes and decisions. Does having power over a situation mean you should always control it? Why is it important to listen to others?", icon: "⚖️" },
+        ],
+      },
+      {
+        kind: "grid",
+        variant: "learning",
+        title: "Vocabulary List",
+        subtitle: "Discover some interesting words and ideas while reading together.",
+        items: [
+          { title: "Miniature", text: "Something made or existing on a very small scale. Little Bear may be tiny, but his world is anything but small.", icon: "🔎" },
+          { title: "Figurine", text: "A small model of a person or character, usually made from plastic, clay or another material.", icon: "🪆" },
+          { title: "Responsibility", text: "The duty to take care of something or someone and make thoughtful decisions.", icon: "🤲" },
+          { title: "Curiosity", text: "A strong desire to learn, explore or discover something new. Omri’s curiosity leads him to an extraordinary discovery.", icon: "✨" },
+          { title: "Iroquois", text: "A historical English name for the Haudenosaunee, an Indigenous confederacy of nations in North America. Little Bear belongs to this cultural world.", icon: "🪶" },
+        ],
+      },
+      {
+        kind: "author",
+        name: "Lynne Reid Banks",
+        photo: imgbanks_author,
+        photoAlt: "Portrait of Lynne Reid Banks",
+        tagline: "MASTER STORYTELLER",
+        paras: [
+          "Lynne Reid Banks was a British author who wrote for children, teenagers and adults. Before becoming a full-time writer, she worked as an actress and journalist, and became Britain’s first female television news reporter in 1955.",
+          "Published in 1980, The Indian in the Cupboard became her best-known children’s novel and the beginning of a much-loved five-book series.",
+          "Banks had a gift for taking an ordinary childhood object and turning it into the beginning of an extraordinary adventure. Through Omri’s magical cupboard, she invites readers to imagine a world where the impossible becomes real — and where every discovery brings a new question.",
+        ],
+        chips: ["Lynne Reid Banks: 1929–2024 · Children’s Fiction, Fantasy, Adventure"],
+      },
+      {
+        kind: "series",
+        variant: "cards",
+        title: "Start a Reading Habit",
+        subtitle: "Loved The Indian in the Cupboard? Continue exploring stories filled with imagination, friendship and adventure.",
+        note: "Explore the Indian in the Cupboard series and discover where the adventure leads next.",
+        items: [
+          {
+            title: "The Return of the Indian",
+            text: "The next adventure in Omri and Little Bear’s story. The magic of the cupboard continues, bringing new discoveries and challenges.",
+            image: imgreturn_of_the_indian,
+            alt: "The Return of the Indian by Lynne Reid Banks",
+          },
+          {
+            title: "The Secret of the Indian",
+            text: "Another journey into the world of the cupboard, where Omri discovers that its magic holds more secrets than he first imagined.",
+            image: imgsecret_of_the_indian,
+            alt: "The Secret of the Indian by Lynne Reid Banks",
+          },
+          {
+            title: "The Mystery of the Cupboard",
+            text: "A new discovery takes Omri closer to understanding the history and origins of the magical cupboard.",
+            image: imgmystery_of_the_cupboard,
+            alt: "The Mystery of the Cupboard by Lynne Reid Banks",
+          },
+        ],
+      },
+      {
+        kind: "cta",
+        title: ["Start Your Child’s", "Reading Journey", "Today"],
+        text: "What begins with a tiny plastic figure becomes an adventure that opens up an entirely new world.\nThe Indian in the Cupboard is a timeless reminder that imagination can take us anywhere — and that looking after someone else means understanding that their world matters just as much as ours.\n✨ Discover this month’s Book of the Month at The Reading Elf.",
+        button: "GET THIS BOOK VIA WHATSAPP →",
+        href: `https://wa.me/919500056482?text=${encodeURIComponent("Hi, I’d like to know more about The Indian in the Cupboard by Lynne Reid Banks")}`,
+      },
+    ],
+  },
   {
     slug: "gruffalo-granny",
     metaDescription: "Explore this month’s featured book: Gruffalo Granny by Julia Donaldson & Axel Scheffler. The newest addition to the Gruffalo family arrives with tusks, claws and a walking stick, for readers aged 3-8.",

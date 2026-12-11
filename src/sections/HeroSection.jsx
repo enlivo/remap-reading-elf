@@ -5,7 +5,7 @@ import {
 } from "motion/react";
 
 import heroIllustration from "../../assets/images/hero-illustration.jpg";
-import monthlyBest from "../../assets/images/monthly-best-november.png";
+import monthlyBest from "../../assets/images/monthly-best-december.png";
 
 import usePhoneLandingViewport from "./usePhoneLandingViewport.js";
 
@@ -360,7 +360,7 @@ export default function HeroSection({
       </motion.p>
 
       <motion.a
-        href="/books/gruffalo-granny"
+        href="/books/the-indian-in-the-cupboard"
         className="landing-hero__monthly"
         style={{
           opacity:
@@ -371,7 +371,7 @@ export default function HeroSection({
       >
         <img
           src={monthlyBest}
-          alt="Monthly Best: Gruffalo Granny by Julia Donaldson & Axel Scheffler"
+          alt="Monthly Best: The Indian in the Cupboard by Lynne Reid Banks"
         />
       </motion.a>
     </section>

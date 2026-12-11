@@ -20,6 +20,7 @@ const THEMES = {
   "unstoppable-us": { line: -1 },
   "norse-mythology": { line: 1 },
   "gruffalo-granny": { line: 1 },
+  "the-indian-in-the-cupboard": { line: 1 },
 };
 
 /* text with "\n" becomes separate paragraphs */
@@ -254,6 +255,8 @@ function SeriesSection({ section, tone }) {
             </figure>
           ))}
         </div>
+
+        {section.note && <p className="book-series__note">{section.note}</p>}
       </div>
     </section>
   );
