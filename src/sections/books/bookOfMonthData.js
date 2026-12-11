@@ -148,6 +148,7 @@ export const BOOKS_OF_MONTH = [
       {
         kind: "series",
         variant: "cards",
+        fit: "contain",
         title: "Start a Reading Habit",
         subtitle: "Loved The Indian in the Cupboard? Continue exploring stories filled with imagination, friendship and adventure.",
         note: "Explore the Indian in the Cupboard series and discover where the adventure leads next.",

@@ -758,6 +758,34 @@
   }
 }
 
+/* ---------- December book: uncropped series covers (fit="contain") ---------- */
+
+.book-series--contain {
+  align-items: start;
+}
+
+.book-series--contain .book-series__art {
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+.book-series--contain .book-series__art img {
+  aspect-ratio: 2 / 3;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .book-series--contain,
+  .book-series--contain[style*="--cols: 3"],
+  .book-series--contain[style*="--cols: 4"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .book-series--contain .book-series__art {
+    max-width: 220px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .book-card,
   .book-series__art {

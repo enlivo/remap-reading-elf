@@ -224,7 +224,9 @@ function SeriesSection({ section, tone }) {
         <SectionHead title={section.title} subtitle={section.subtitle} />
 
         <div
-          className="book-series"
+          className={`book-series${
+            section.fit === "contain" ? " book-series--contain" : ""
+          }`}
           style={{ "--cols": section.items.length }}
         >
           {section.items.map((item) => (
