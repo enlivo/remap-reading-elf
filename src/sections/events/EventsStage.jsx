@@ -15,9 +15,7 @@ import greenBurst from "../../../design-assets/Website/Events/Elements of Events
 import peachBurst from "../../../design-assets/Website/Events/Elements of Events/1.png";
 import redBurst from "../../../design-assets/Website/Events/Elements of Events/3.png";
 
-import readUnderStarsImage from "../../../assets/images/events-page/read-under-the-stars.webp";
-import childrensDayImage from "../../../assets/images/events-page/childrens-day-storytelling.webp";
-import soundAndSpellImage from "../../../assets/images/events-page/sound-and-spell-safari.webp";
+import detectivesClubImage from "../../../assets/images/events-page/friday-detectives-club.webp";
 
 /*
  * The main screen is taller than the viewport so the heading and all event
@@ -26,76 +24,30 @@ import soundAndSpellImage from "../../../assets/images/events-page/sound-and-spe
  * height (100 + EVENTS_MAIN_HEIGHT) in events.css. Each card adds its own
  * min-height (62svh) plus the gap between cards (4svh) to this total.
  */
-const EVENTS_MAIN_HEIGHT = 262;
+const EVENTS_MAIN_HEIGHT = 130;
 const EXTRA_RATIO = (EVENTS_MAIN_HEIGHT - 100) / EVENTS_MAIN_HEIGHT;
 
 const EVENTS = [
   {
-    slug: "childrens-day-storytelling",
-    title: "Children's Day Special Storytelling",
-    host: "Storytelling by Nagarajan S.",
+    slug: "friday-evening-detectives-club",
+    title: "The Friday Evening Detectives Club",
+    host: "A Mystery-Solving Experience at The Reading Elf",
     description:
-      "A little magic, a lot of stories! Celebrate Children's Day with two delightful dragon adventures filled with imagination, laughter and fun.",
-    featuring: [
-      "Dragon Rock – Written by Elena Ashley",
-      "Rugby, My Pet Dragon – Written by Nagarajan S.",
-    ],
+      "Think sharp. Look closer. Crack the case. Get ready for an evening of clues, riddles and exciting challenges! Put your observation and problem-solving skills to the test as you uncover mysteries and work your way towards cracking the case.",
     details: [
-      ["Date", "14 November 2026"],
-      ["Time", "5:30 PM onwards"],
-      ["Age group", "Ages 5 and above"],
-      ["Entry fee", "Free Entry"],
+      ["Date", "11 December 2026"],
+      ["Time", "6:30 PM onwards"],
+      ["Age group", "9–12 years"],
+      ["Entry fee", "Exclusively for Book Passport holders"],
     ],
-    note: "Let's celebrate childhood, one story at a time! ✨",
-    venue: "Reading Elf Rooftop, Thoraipakkam, Chennai",
+    highlight: "December Launch – FREE!",
+    note: "Let's make Friday evenings a little more mysterious!",
+    venue: "The Reading Elf Rooftop, Thoraipakkam, Chennai",
     phone: "95000 56482",
-    image: childrensDayImage,
-    imageAlt: "A storyteller tells a dragon story to children on a lantern-lit rooftop.",
+    image: detectivesClubImage,
+    imageAlt: "Four children solve a mystery in a library, with a magnifying glass, an open book, paw prints and a treasure map.",
     registrationUrl: `https://wa.me/919500056482?text=${encodeURIComponent(
-      "Hi! I'd like to register for Children's Day Special Storytelling on 14 November.",
-    )}`,
-  },
-  {
-    slug: "read-under-the-stars",
-    title: "Read Under the Stars",
-    host: "A Rooftop Reading Experience at The Reading Elf",
-    description:
-      "A quiet rooftop reading evening where book lovers can pick a book, find a cosy spot, and enjoy reading under the stars.",
-    details: [
-      ["Dates", "20, 21 & 22 November"],
-      ["Time", "6:00 PM – 8:30 PM"],
-      ["Age group", "8 years and above"],
-      ["Entry fee", "₹500 per person"],
-    ],
-    highlight: "Exclusively for Book Passport holders",
-    note: "Pick a book. Find a spot. Simply read. ✨",
-    venue: "Rooftop, The Reading Elf, Thoraipakkam, Chennai",
-    phone: "95000 56482",
-    image: readUnderStarsImage,
-    imageAlt: "Families reading on a lantern-lit rooftop under a starry night sky.",
-    registrationUrl: `https://wa.me/919500056482?text=${encodeURIComponent(
-      "Hi! I'd like to book a spot for Read Under the Stars (20-22 November).",
-    )}`,
-  },
-  {
-    slug: "sound-and-spell-safari",
-    title: "Sound & Spell Safari",
-    host: "With Bhagirathi Sivamani · Sound-to-Word Mastery",
-    description:
-      "Where letters turn into words and words come alive. Join us for an engaging learning experience exploring phonics, spelling and grammar.",
-    details: [
-      ["Date", "5 December 2026"],
-      ["Time", "5:00 PM onwards"],
-      ["Age group", "Ages 5+"],
-      ["Entry fee", "₹699 per child"],
-    ],
-    highlight: "Parents are also welcome!",
-    venue: "Reading Elf, Thoraipakkam, Chennai",
-    phone: "95000 56482",
-    image: soundAndSpellImage,
-    imageAlt: "A teacher reads from a glowing book as letters float up, with children listening on a sunny terrace.",
-    registrationUrl: `https://wa.me/919500056482?text=${encodeURIComponent(
-      "Hi! I'd like to register for Sound & Spell Safari on 5 December.",
+      "Hi, I'd like to register for The Friday Evening Detectives Club on 11 December 2026.",
     )}`,
   },
 ];

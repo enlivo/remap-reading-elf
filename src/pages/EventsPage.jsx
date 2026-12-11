@@ -5,7 +5,7 @@ export default function EventsPage() {
   usePageMeta({
     title: "Kids Events & Storytime in Thoraipakkam, Chennai | The Reading Elf",
     description:
-      "Storytelling, reading and learning events for kids at The Reading Elf in Thoraipakkam, off OMR, Chennai.",
+      "Storytelling, mystery nights and reading adventures for kids at The Reading Elf, Thoraipakkam, Chennai. See what's on this month.",
     path: "/events",
   });
 

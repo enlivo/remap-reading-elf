@@ -738,12 +738,7 @@
   }
 
   .landing-hero__headline {
-    /*
-     * Pushed down from 9.5svh so the now-three-line New Events pill
-     * (.landing-hero__event, further up this file) never overlaps the
-     * headline on short phones.
-     */
-    top: 14svh;
+    top: 9.5svh;
     left: 3%;
 
     width: 94%;
